@@ -4,6 +4,10 @@ using UnityEngine;
 public class GameOverUI : MonoBehaviour
 {
     [SerializeField] private GameController _gameController;
+    [SerializeField] private TMP_Text _commonPointsText;
+    [SerializeField] private TMP_Text _uncommonPointsText;
+    [SerializeField] private TMP_Text _rarePointsText;
+    [SerializeField] private TMP_Text _finalScoreText;
     // Add member variables to store references to the Text Components for the
     //      various points texts.
 
@@ -14,6 +18,10 @@ public class GameOverUI : MonoBehaviour
     {
         gameObject.SetActive(true);
 
+        if (_commonPointsText != null) _commonPointsText.text = "Common: " + commonPoints;
+        if (_uncommonPointsText != null) _uncommonPointsText.text = "Uncommon: " + uncommonPoints;
+        if (_rarePointsText != null) _rarePointsText.text = "Rare: " + rarePoints;
+        if (_finalScoreText != null) _finalScoreText.text = _itemString + finalPoints;
         // Update the points text with the final scores.
     }
 
