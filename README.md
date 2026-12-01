@@ -2,6 +2,7 @@
 ## Devlogs
 ### Milestone 1
   When I was setting up the animations for the Player and my Animator Controller, whenever it did the Kicking animation or Jumping animation, the triggered animation made it look really short and cut off before finishing the full animation. To fix this, I asked for help from my peers and they provided videos to help me with this problem. I then looked at Minigame 3 to look for a reference for help to see what I did wrong. I checked how my Animator parameters and transitions were configured making sure my kick was set to trigger and my walking and jumping parameter was set to bool while also making sure non-looping clips like the kick animation weren't cut short by immediate transitions or missing exit times beofore returning to Idle or Walk.
+  
   My thought process started by testing the movement, jumping, and kicking in Play mode while watching the Animator window to see which state was interrupting or cutting the animation short. After checking how the Player's Animator updated walking, jumping, and kick, I adjusted the transition settings such as keeping "Has Exit Time" on the return transition from the kick state so the full kick played out, while keeping instant zerp exit time transitions where quick movement felt better. Testing this in Play mode after this made it so that the animation played cleanly without cutting it off too early.
 
 ### Milestone 2
