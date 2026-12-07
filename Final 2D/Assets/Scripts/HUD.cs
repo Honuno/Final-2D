@@ -49,9 +49,9 @@ public class HUD : MonoBehaviour
     public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)
     {
         // Update all of the text.
-        if (_commonPointsText != null) _commonPointsText.text = "Common: " + commonPoints;
-        if (_uncommonPointsText != null) _uncommonPointsText.text = "Uncommon: " + uncommonPoints;
-        if (_rarePointsText != null) _rarePointsText.text = "Rare: " + rarePoints;
+        if (_commonPointsText != null) _commonPointsText.text = "  Common: " + commonPoints;
+        if (_uncommonPointsText != null) _uncommonPointsText.text = "  Uncommon: " + uncommonPoints;
+        if (_rarePointsText != null) _rarePointsText.text = "  Rare: " + rarePoints;
     }
 
     // ------------------------------------------------------------------------
